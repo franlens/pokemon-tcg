@@ -232,6 +232,150 @@
           ]
         }
       ]
+    },
+    "https://seller.tcgplayer.com/blog/top-selling-magic-the-gathering-cards-on-tcgplayer-november-2026": {
+      "url": "https://seller.tcgplayer.com/blog/top-selling-magic-the-gathering-cards-on-tcgplayer-november-2026",
+      "title": "Top Selling Magic: The Gathering Cards on TCGplayer: November 2026",
+      "published": "2026-12-01",
+      "checked_at": "2026-12-02T05:00:21+01:00",
+      "files": [
+        {
+          "path": "tcgplayer/top-selling/magic/2026-12-01-mtg-top-selling-singles-50-november-2026.csv",
+          "source": "https://8946057.fs1.hubspotusercontent-na1.net/hubfs/8946057/Seller Marketing - CSVs/Seller Marketing - Top Selling CSVs/MTG Top Selling Singles $50%2B - November 2026.csv",
+          "link": "https://bit.ly/48MYnP9",
+          "category": "top-selling",
+          "game": "magic",
+          "rows": 100,
+          "columns": [
+            "Rank",
+            "Product Name",
+            "Set Name",
+            "Average Sale Price"
+          ]
+        },
+        {
+          "path": "tcgplayer/top-selling/magic/2026-12-01-mtg-top-selling-singles-1-50-november-2026.csv",
+          "source": "https://8946057.fs1.hubspotusercontent-na1.net/hubfs/8946057/Seller Marketing - CSVs/Seller Marketing - Top Selling CSVs/MTG Top Selling Singles $1-$50 - November 2026.csv",
+          "link": "https://bit.ly/3VrLJly",
+          "category": "top-selling",
+          "game": "magic",
+          "rows": 100,
+          "columns": [
+            "Rank",
+            "Product Name",
+            "Set Name",
+            "Average Sale Price"
+          ]
+        }
+      ]
+    },
+    "https://seller.tcgplayer.com/blog/top-selling-one-piece-cards-on-tcgplayer-november-2026": {
+      "url": "https://seller.tcgplayer.com/blog/top-selling-one-piece-cards-on-tcgplayer-november-2026",
+      "title": "Top Selling One Piece Cards on TCGplayer: November 2026",
+      "published": "2026-12-01",
+      "checked_at": "2026-12-02T05:00:07+01:00",
+      "files": [
+        {
+          "path": "tcgplayer/top-selling/one-piece-card-game/2026-12-01-opc-top-selling-singles-50-november-2026.csv",
+          "source": "https://8946057.fs1.hubspotusercontent-na1.net/hubfs/8946057/Seller Marketing - CSVs/Seller Marketing - Top Selling CSVs/OPC Top Selling Singles $50%2B - November 2026.csv",
+          "link": "https://bit.ly/4AiTYQ3",
+          "category": "top-selling",
+          "game": "one-piece-card-game",
+          "rows": 100,
+          "columns": [
+            "Rank",
+            "Product Name",
+            "Set Name",
+            "Average Sale Price"
+          ]
+        },
+        {
+          "path": "tcgplayer/top-selling/one-piece-card-game/2026-12-01-opc-top-selling-singles-1-50-november-2026.csv",
+          "source": "https://8946057.fs1.hubspotusercontent-na1.net/hubfs/8946057/Seller Marketing - CSVs/Seller Marketing - Top Selling CSVs/OPC Top Selling Singles $1-$50 - November 2026.csv",
+          "link": "https://bit.ly/4zXJC78",
+          "category": "top-selling",
+          "game": "one-piece-card-game",
+          "rows": 100,
+          "columns": [
+            "Rank",
+            "Product Name",
+            "Set Name",
+            "Average Sale Price"
+          ]
+        }
+      ]
+    },
+    "https://seller.tcgplayer.com/blog/top-selling-pokémon-cards-on-tcgplayer-november-2026": {
+      "url": "https://seller.tcgplayer.com/blog/top-selling-pok%C3%A9mon-cards-on-tcgplayer-november-2026",
+      "title": "Top Selling Pokémon Cards on TCGplayer: November 2026",
+      "published": "2026-12-01",
+      "checked_at": "2026-12-02T05:00:16+01:00",
+      "files": [
+        {
+          "path": "tcgplayer/top-selling/pokemon/2026-12-01-pkmn-top-selling-singles-50-november-2026.csv",
+          "source": "https://8946057.fs1.hubspotusercontent-na1.net/hubfs/8946057/Seller Marketing - CSVs/Seller Marketing - Top Selling CSVs/PKMN Top Selling Singles $50%2B - November 2026.csv",
+          "link": "https://bit.ly/3XeeuTl",
+          "category": "top-selling",
+          "game": "pokemon",
+          "rows": 100,
+          "columns": [
+            "Rank",
+            "Product Name",
+            "Set Name",
+            "Average Sale Price"
+          ]
+        },
+        {
+          "path": "tcgplayer/top-selling/pokemon/2026-12-01-pkmn-top-selling-singles-1-50-november-2026.csv",
+          "source": "https://8946057.fs1.hubspotusercontent-na1.net/hubfs/8946057/Seller Marketing - CSVs/Seller Marketing - Top Selling CSVs/PKMN Top Selling Singles $1-$50 - November 2026.csv",
+          "link": "https://bit.ly/3VrQAmy",
+          "category": "top-selling",
+          "game": "pokemon",
+          "rows": 100,
+          "columns": [
+            "Rank",
+            "Product Name",
+            "Set Name",
+            "Average Sale Price"
+          ]
+        }
+      ]
+    },
+    "https://seller.tcgplayer.com/blog/top-selling-yu-gi-oh-cards-on-tcgplayer-november-2026": {
+      "url": "https://seller.tcgplayer.com/blog/top-selling-yu-gi-oh-cards-on-tcgplayer-november-2026",
+      "title": "Top Selling Yu-Gi-Oh! Cards on TCGplayer: November 2026",
+      "published": "2026-12-01",
+      "checked_at": "2026-12-02T05:00:11+01:00",
+      "files": [
+        {
+          "path": "tcgplayer/top-selling/yugioh/2026-12-01-ygo-top-selling-singles-50-november-2026.csv",
+          "source": "https://8946057.fs1.hubspotusercontent-na1.net/hubfs/8946057/Seller Marketing - CSVs/Seller Marketing - Top Selling CSVs/YGO Top Selling Singles $50%2B - November 2026.csv",
+          "link": "https://bit.ly/4B9OmI2",
+          "category": "top-selling",
+          "game": "yugioh",
+          "rows": 100,
+          "columns": [
+            "Rank",
+            "Product Name",
+            "Set Name",
+            "Average Sale Price"
+          ]
+        },
+        {
+          "path": "tcgplayer/top-selling/yugioh/2026-12-01-ygo-top-selling-singles-1-50-november-2026.csv",
+          "source": "https://8946057.fs1.hubspotusercontent-na1.net/hubfs/8946057/Seller Marketing - CSVs/Seller Marketing - Top Selling CSVs/YGO Top Selling Singles $1-$50 - November 2026.csv",
+          "link": "https://bit.ly/49wPaKU",
+          "category": "top-selling",
+          "game": "yugioh",
+          "rows": 100,
+          "columns": [
+            "Rank",
+            "Product Name",
+            "Set Name",
+            "Average Sale Price"
+          ]
+        }
+      ]
     }
   }
 }
