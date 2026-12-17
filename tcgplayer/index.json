@@ -539,6 +539,73 @@
           ]
         }
       ]
+    },
+    "https://seller.tcgplayer.com/blog/price-trends-magic-the-gathering-cards-dropping-in-price-12-16-2026": {
+      "url": "https://seller.tcgplayer.com/blog/price-trends-magic-the-gathering-cards-dropping-in-price-12-16-2026",
+      "title": "Price Trends: Magic: The Gathering Cards Dropping in Price - 12/16/2026",
+      "published": "2026-12-16",
+      "checked_at": "2026-12-17T05:00:12+01:00",
+      "files": [
+        {
+          "path": "tcgplayer/price-trends/magic/2026-12-16-magic-price-trends-report-decreasing-november-2026.csv",
+          "source": "https://8946057.fs1.hubspotusercontent-na1.net/hubfs/8946057/Seller Marketing - CSVs/Seller Marketing - Price Trends CSVs/Magic Price Trends Report (Decreasing) - November 2026.csv",
+          "link": "https://bit.ly/4jXqNes",
+          "category": "price-trends",
+          "game": "magic",
+          "rows": 100,
+          "columns": [
+            "Product Condition ID",
+            "Product Line",
+            "Set Name",
+            "Product Name",
+            "Condition",
+            "Rarity",
+            "Initial Market Price",
+            "Final Market Price",
+            "Absolute Change ($)",
+            "Change (%)"
+          ]
+        }
+      ]
+    },
+    "https://seller.tcgplayer.com/blog/q4-update-on-our-strategy-whats-new-and-whats-next": {
+      "url": "https://seller.tcgplayer.com/blog/q4-update-on-our-strategy-whats-new-and-whats-next",
+      "title": "Q4 Update on Our Strategy: What’s New and What’s Next",
+      "published": "2026-12-16",
+      "checked_at": "2026-12-17T05:00:06+01:00",
+      "files": []
+    },
+    "https://seller.tcgplayer.com/blog/tcgplayer-catalog-end-of-year-highlights-for-2026": {
+      "url": "https://seller.tcgplayer.com/blog/tcgplayer-catalog-end-of-year-highlights-for-2026",
+      "title": "TCGplayer Catalog End-Of-Year Highlights for 2026",
+      "published": "2026-12-16",
+      "checked_at": "2026-12-17T05:00:04+01:00",
+      "files": []
+    },
+    "https://seller.tcgplayer.com/blog/the-100-most-expensive-bulk-yu-gi-oh-cards-right-now-december-2026": {
+      "url": "https://seller.tcgplayer.com/blog/the-100-most-expensive-bulk-yu-gi-oh-cards-right-now-december-2026",
+      "title": "The 100 Most Expensive \"Bulk\" Yu-Gi-Oh Cards Right Now - December 2026",
+      "published": "2026-12-16",
+      "checked_at": "2026-12-17T05:00:09+01:00",
+      "files": [
+        {
+          "path": "tcgplayer/price-trends/yugioh/2026-12-16-100-most-expensive-bulk-yu-gi-oh-cards-december-2026.csv",
+          "source": "https://8946057.fs1.hubspotusercontent-na1.net/hubfs/8946057/Seller Marketing - CSVs/Seller Marketing - Price Trends CSVs/100 Most Expensive Bulk Yu-Gi-Oh! Cards - December 2026.csv",
+          "link": "https://bit.ly/4D5crRO",
+          "category": "price-trends",
+          "game": "yugioh",
+          "rows": 100,
+          "columns": [
+            "Product Condition ID",
+            "Product Line",
+            "Set Name",
+            "Product Name",
+            "Condition",
+            "Rarity",
+            "Final Market Price"
+          ]
+        }
+      ]
     }
   }
 }
